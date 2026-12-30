@@ -1,0 +1,5 @@
+{
+  "name": "Hyper Craft",
+  "description": "3D survival voxel sandbox game with Overworld and Nether dimensions, animated mobs, crafting, tools, and animated water, lava, and cloud shaders.",
+  "requestFramePermissions": []
+}
